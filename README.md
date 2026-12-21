@@ -86,4 +86,8 @@ My practice Quetions here
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0125-valid-palindrome) |
+## Database
+|  |
+| ------- |
+| [0177-nth-highest-salary](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0177-nth-highest-salary) |
 <!---LeetCode Topics End-->
