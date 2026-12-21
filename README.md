@@ -6,6 +6,7 @@ My practice Quetions here
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0075-sort-colors) |
@@ -79,6 +80,7 @@ My practice Quetions here
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0141-linked-list-cycle) |
 ## String
 |  |
