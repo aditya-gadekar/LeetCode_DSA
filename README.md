@@ -13,6 +13,7 @@ My practice Quetions here
 | [0078-subsets](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0078-subsets) |
 | [0189-rotate-array](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0198-house-robber) |
+| [0287-find-the-duplicate-number](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0287-find-the-duplicate-number) |
 | [0518-coin-change-ii](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0518-coin-change-ii) |
 ## Divide and Conquer
 |  |
@@ -53,6 +54,7 @@ My practice Quetions here
 |  |
 | ------- |
 | [0078-subsets](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0078-subsets) |
+| [0287-find-the-duplicate-number](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0287-find-the-duplicate-number) |
 ## Linked List
 |  |
 | ------- |
@@ -72,6 +74,7 @@ My practice Quetions here
 | [0141-linked-list-cycle](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0234-palindrome-linked-list) |
+| [0287-find-the-duplicate-number](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
@@ -93,4 +96,16 @@ My practice Quetions here
 |  |
 | ------- |
 | [0177-nth-highest-salary](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0177-nth-highest-salary) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
