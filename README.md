@@ -11,6 +11,7 @@ My practice Quetions here
 | [0053-maximum-subarray](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0078-subsets) |
+| [0189-rotate-array](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0198-house-robber) |
 | [0518-coin-change-ii](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0518-coin-change-ii) |
 ## Divide and Conquer
@@ -30,6 +31,7 @@ My practice Quetions here
 | ------- |
 | [0007-reverse-integer](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -68,6 +70,7 @@ My practice Quetions here
 | [0075-sort-colors](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0141-linked-list-cycle) |
+| [0189-rotate-array](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/aditya-gadekar/LeetCode_DSA/tree/master/0234-palindrome-linked-list) |
 ## Sorting
 |  |
